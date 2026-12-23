@@ -15,7 +15,7 @@
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "@fontsource-variable/newsreader": "^5.2.8",
     "@tailwindcss/vite": "^4.1.18",
-    "astro": "^6.0.4",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.1.18"
   }
 }
