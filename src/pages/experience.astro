@@ -1,0 +1,199 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { SITE, EXPERIENCES, EDUCATION, CERTIFICATIONS, SKILLS } from '../data/profile';
+
+const categories = [
+  'All',
+  'Advisory & Venture',
+  'AI Training',
+  'Editorial & Council',
+  'Engineering & Product',
+  'Growth & GTM',
+  'Community & Early Career',
+];
+---
+
+<BaseLayout
+  title={`Experience & Ventures — ${SITE.name}`}
+  description="Complete chronological career timeline of Harshith Vaddiparthy across Harshith Ventures, Outskill, Kenzai Intelligence Inc., Forbes Technology Council, VentureBeat, loopfour, ARTIFIN, and Metaschool."
+  canonicalPath="/experience"
+  pageType="CollectionPage"
+  breadcrumbs={[
+    { name: 'Home', url: SITE.url },
+    { name: 'Experience', url: `${SITE.url}/experience` },
+  ]}
+>
+  <section class="border-b border-[var(--border)] bg-[var(--bg-elevated)] py-14 sm:py-20">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8">
+      <p class="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">
+        Career &amp; Ventures
+      </p>
+      <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-[var(--ink)] sm:text-5xl">
+        Experience, Leadership &amp; Credentials
+      </h1>
+      <p class="mt-4 max-w-3xl text-base leading-relaxed text-[var(--ink-secondary)]">
+        A complete record spanning enterprise AI consulting, cohort instruction, venture building, technical authorship, and international B2B growth across India, the United States, Canada, Singapore, and the UAE.
+      </p>
+
+      <!-- Filter Pills (Progressive Enhancement) -->
+      <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter experience by category">
+        {
+          categories.map((cat, idx) => (
+            <button
+              type="button"
+              data-filter={cat}
+              aria-pressed={idx === 0 ? 'true' : 'false'}
+              class:list={[
+                'exp-filter-btn rounded-full border px-3.5 py-1.5 font-mono text-xs transition-colors',
+                idx === 0
+                  ? 'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent-ink)]'
+                  : 'border-[var(--border)] bg-[var(--bg)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)]',
+              ]}
+            >
+              {cat}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section class="py-14 sm:py-16">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8">
+      <div id="experience-list" class="space-y-6">
+        {
+          EXPERIENCES.map((exp) => (
+            <article
+              data-category={exp.category}
+              class="exp-card rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 sm:p-8"
+            >
+              <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--border)] pb-4">
+                <div>
+                  <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]">
+                    {exp.category}
+                  </span>
+                  <h2 class="mt-1 text-2xl font-semibold tracking-tight text-[var(--ink)]">
+                    {exp.organization}
+                  </h2>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 font-mono text-xs text-[var(--ink-muted)]">
+                  {exp.location && <span>{exp.location}</span>}
+                  {exp.totalDuration && <span>Total: {exp.totalDuration}</span>}
+                </div>
+              </div>
+
+              <div class="mt-5 space-y-6">
+                {exp.roles.map((role) => (
+                  <div class="relative pl-4 before:absolute before:top-2 before:bottom-1 before:left-0 before:w-0.5 before:bg-[var(--border-strong)]">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <h3 class="text-base font-semibold text-[var(--ink)]">{role.title}</h3>
+                      <p class="font-mono text-xs text-[var(--ink-muted)]">
+                        {role.period}
+                        {role.duration ? ` (${role.duration})` : ''}
+                        {role.location && !exp.location ? ` · ${role.location}` : ''}
+                      </p>
+                    </div>
+                    {role.bullets && role.bullets.length > 0 && (
+                      <ul class="mt-3 space-y-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                        {role.bullets.map((bullet) => (
+                          <li class="flex items-start gap-2.5">
+                            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" aria-hidden="true"></span>
+                            <span>{bullet}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Education, Certifications & Skills -->
+  <section class="border-t border-[var(--border)] bg-[var(--bg-subtle)]/50 py-14 sm:py-16">
+    <div class="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-3">
+      <div class="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6">
+        <h2 class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">
+          Education
+        </h2>
+        <div class="mt-4 space-y-4">
+          {
+            EDUCATION.map((edu) => (
+              <div class="border-b border-[var(--border)] pb-4 last:border-b-0 last:pb-0">
+                <h3 class="text-base font-semibold text-[var(--ink)]">{edu.institution}</h3>
+                <p class="mt-1 text-sm text-[var(--ink-secondary)]">{edu.credential}</p>
+                <p class="mt-1 font-mono text-xs text-[var(--ink-muted)]">{edu.period}</p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6">
+        <h2 class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">
+          Certifications &amp; Speaking
+        </h2>
+        <ul class="mt-4 space-y-3">
+          {
+            CERTIFICATIONS.map((cert) => (
+              <li class="border-b border-[var(--border)] pb-3 last:border-b-0 last:pb-0">
+                <p class="text-sm font-semibold text-[var(--ink)]">{cert.name}</p>
+                <p class="font-mono text-xs text-[var(--ink-muted)]">{cert.category}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6">
+        <h2 class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">
+          Skills &amp; Specialties
+        </h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {
+            SKILLS.map((skill) => (
+              <li class="rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono text-xs text-[var(--ink-secondary)]">
+                {skill}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CtaBanner />
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll('.exp-filter-btn');
+    const cards = document.querySelectorAll('.exp-card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-pressed', String(active));
+          b.classList.toggle('border-[var(--accent)]', active);
+          b.classList.toggle('bg-[var(--accent-soft)]', active);
+          b.classList.toggle('text-[var(--accent-ink)]', active);
+          b.classList.toggle('border-[var(--border)]', !active);
+          b.classList.toggle('bg-[var(--bg)]', !active);
+          b.classList.toggle('text-[var(--ink-secondary)]', !active);
+        });
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          const show = selected === 'All' || cat === selected;
+          card.classList.toggle('hidden', !show);
+        });
+      });
+    });
+  })();
+</script>

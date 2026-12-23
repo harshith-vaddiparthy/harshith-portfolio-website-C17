@@ -1,0 +1,189 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/profile';
+---
+
+<BaseLayout
+  title={`Contact — ${SITE.name}`}
+  description="Contact Harshith Vaddiparthy (hi@harshith.com) for enterprise AI consulting, corporate AI workshops, product advisory, and speaking."
+  canonicalPath="/contact"
+  pageType="ContactPage"
+  breadcrumbs={[
+    { name: 'Home', url: SITE.url },
+    { name: 'Contact', url: `${SITE.url}/contact` },
+  ]}
+>
+  <section class="py-14 sm:py-20">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8">
+      <div class="grid gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">
+            Get in Touch
+          </p>
+          <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-[var(--ink)] sm:text-5xl">
+            Let’s build or train with purpose.
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-[var(--ink-secondary)]">
+            Whether you are scoping an enterprise AI architecture, booking a hands-on corporate workshop, or exploring venture and growth advisory, reach out directly.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-[var(--ink-muted)]">
+                Direct Email
+              </p>
+              <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                <a
+                  href={`mailto:${SITE.email}`}
+                  class="font-mono text-base font-semibold text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--accent)]"
+                >
+                  {SITE.email}
+                </a>
+                <button
+                  id="copy-email-btn"
+                  type="button"
+                  data-email={SITE.email}
+                  class="rounded-md border border-[var(--border)] bg-[var(--bg)] px-3 py-1 font-mono text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-[var(--ink-muted)]">
+                LinkedIn
+              </p>
+              <a
+                href={SITE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink)] underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--accent)]"
+              >
+                linkedin.com/in/harshith-vaddiparthy ↗
+              </a>
+            </div>
+
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-[var(--ink-muted)]">
+                Base Location
+              </p>
+              <p class="mt-2 text-sm text-[var(--ink-secondary)]">
+                {SITE.location} (Available globally &amp; remotely)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 sm:p-8">
+            <h2 class="text-xl font-semibold text-[var(--ink)]">Quick Inquiry Composer</h2>
+            <p class="mt-1 text-sm text-[var(--ink-secondary)]">
+              Drafts a structured email directly in your mail client to <span class="font-mono">{SITE.email}</span>.
+            </p>
+
+            <form id="contact-composer" class="mt-6 space-y-5">
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="sender-name" class="block text-sm font-medium text-[var(--ink)]">
+                    Your Name
+                  </label>
+                  <input
+                    id="sender-name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Alex Rivera"
+                    class="mt-1.5 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label for="sender-org" class="block text-sm font-medium text-[var(--ink)]">
+                    Company / Organization
+                  </label>
+                  <input
+                    id="sender-org"
+                    name="org"
+                    type="text"
+                    placeholder="Acme Corp"
+                    class="mt-1.5 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="engagement-type" class="block text-sm font-medium text-[var(--ink)]">
+                  Engagement Type
+                </label>
+                <select
+                  id="engagement-type"
+                  name="topic"
+                  class="mt-1.5 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2.5 text-sm text-[var(--ink)] focus:border-[var(--accent)] focus:outline-none"
+                >
+                  <option value="Enterprise AI Consulting">Enterprise AI Consulting &amp; Architecture</option>
+                  <option value="Corporate AI Training / Workshop">Corporate AI Training &amp; Workshops</option>
+                  <option value="Venture & Growth Advisory">Venture Building &amp; Growth Advisory</option>
+                  <option value="Speaking / Editorial">Speaking &amp; Editorial Collaboration</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="sender-message" class="block text-sm font-medium text-[var(--ink)]">
+                  Project or Workshop Context
+                </label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Share your goals, team size, or timeline..."
+                  class="mt-1.5 w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="inline-flex w-full items-center justify-center rounded-lg bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90 sm:w-auto"
+              >
+                Open Email Draft
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const copyBtn = document.getElementById('copy-email-btn');
+    copyBtn?.addEventListener('click', async () => {
+      const email = copyBtn.getAttribute('data-email');
+      if (!email) return;
+      try {
+        await navigator.clipboard.writeText(email);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy';
+        }, 2000);
+      } catch {}
+    });
+
+    const form = document.getElementById('contact-composer');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = String(data.get('name') || '').trim();
+      const org = String(data.get('org') || '').trim();
+      const topic = String(data.get('topic') || 'Inquiry');
+      const message = String(data.get('message') || '').trim();
+
+      const subject = encodeURIComponent(`[${topic}] ${name}${org ? ` (${org})` : ''}`);
+      const body = encodeURIComponent(
+        `Hi Harshith,\n\n${message}\n\nBest regards,\n${name}${org ? `\n${org}` : ''}`
+      );
+      window.location.href = `mailto:hi@harshith.com?subject=${subject}&body=${body}`;
+    });
+  })();
+</script>

@@ -1,0 +1,54 @@
+# Harshith Vaddiparthy — Complete Professional Dossier
+
+> AI Consultant | Applied AI Trainer | Corporate AI Training & Workshops | Greater Hyderabad Area
+
+## Canonical Identity
+
+- **Full Name**: Harshith Vaddiparthy
+- **Website**: https://harshith.com
+- **LinkedIn**: https://www.linkedin.com/in/harshith-vaddiparthy/
+- **Email**: hi@harshith.com
+- **Location**: Greater Hyderabad Area
+- **Education**: Humber College — Bachelor of Business Administration (BBA), Sept 2021 – Sept 2024; Oakridge International School (Grades 9–12)
+
+## Executive Summary
+
+Harshith Vaddiparthy is an AI Consultant, Applied AI Trainer, and former Startup CTO. He builds products that further human progress, is deeply engaged in Web3 with a focus on growth and marketing, and actively works at the intersection of LLMs, agentic systems, and enterprise software.
+
+## Active Roles & Affiliations
+
+### Harshith Ventures — Founder & Principal (October 2025 – Present)
+- Independent AI consulting, corporate AI training, and venture advisory practice.
+
+### Outskill — Applied AI Trainer & Program Instructor (June 2026 – Present; previously AI Mentor, January 2025 – May 2026; 2 years total)
+- Delivers professional AI training, applied workshops, and office hours across Outskill's cohort programs, masterclasses, and enterprise learning engagements.
+- Taught prompting and RAG, AI Studio, Dify, n8n automation, Model Context Protocols (MCPs), voice agents, vibe coding, image and video generation, and AI customer-support systems.
+- Designed practical demonstrations, session runbooks, learner guides, visual workflows, and implementation resources.
+- Delivered corporate masterclasses through Outskill partnerships, including Claude, OpenClaw, applied agent workflows, and AI for knowledge work.
+- Contributed to programs including AI Catalyst, Claude Mastery, AI Generalist Accelerator (Cohorts 5–17), and AI Accelerator Program (including Cohort 11).
+
+### Forbes Technology Council — Invited Council Member (August 2025 – Present)
+- Invited member of an exclusive organization of senior-level technology executives, CTOs, CIOs, and founders.
+- Publishes bylined articles on Forbes.com covering AI/ML adoption and implementation strategies, enterprise technology infrastructure, developer tools and emerging technologies, and growth engineering and scalability.
+- Participates in advisory discussions with technology leaders from Salesforce, Amazon, Google, Microsoft, IBM, Adobe, and other organizations.
+
+### VentureBeat — Guest Author (October 2025 – Present)
+- Writes technical deep dives on AI, data infrastructure, and enterprise technology for technical decision-makers.
+- Core topics: open-source innovation and ecosystem lock-in, AI/ML implementation and tooling, developer tools and infrastructure, and enterprise technology strategy.
+
+## Leadership, Startup & Growth History
+
+- **Kenzai Intelligence Inc.** — Co-Founder & CTO (August 2026 – November 2026): Led technology strategy, product architecture, and engineering priorities; mentored student developers; built the AI co-worker platform, Kenzai website, operational dashboards (Kenzai HQ and LongTail dashboard), and a nonprofit workflow dashboard.
+- **loopfour** (San Francisco, CA — 1 year 11 months): Head of Growth (Jul 2025 – Jul 2026), Growth Marketer (Nov 2024 – Jul 2025), Podcast Co-Host (Sep 2024 – Nov 2024).
+- **Ambassadors** (2 years 6 months): Growth Manager (Jan 2024 – Jul 2024, Ottawa, Canada) & Business Development Manager (Feb 2022 – Dec 2023, Remote).
+- **beehiiv** — Investor, Series B Community Round (May 2024).
+- **Metaschool** (Sequoia Surge 07, Singapore) — Marketing Manager [Sequoia Alum] (Feb 2024 – May 2024): Developed content strategy.
+- **Capx** (Dubai, UAE) — Head of Business Development (Nov 2023 – Feb 2024).
+- **ARTIFIN** (Palo Alto, CA) — Former Founder & CEO [Acquired] (Mar 2023 – Dec 2023): Conversational AI Dashboard for Finance Professionals.
+- **Community & Web3 Leadership (2022 – 2023)**: Nvak Collective (Founding Member and Community Builder), Feature / Feature.io (Community and Operations), BasedAF (Head of Social Media and Community), Vitruveo (Discord Community Manager), Nibbl (Community Manager), Born To Die Game (Twitter Spaces Host).
+- **Tim Hortons** (Toronto, Canada) — Baker (Oct 2021 – Feb 2022).
+
+## Top Skills & Certifications
+
+- **Top Skills**: Cybersecurity, Investments, Enterprise Software, Applied AI, Agentic Workflows, RAG, MCPs, Growth Strategy.
+- **Certifications & Recognition**: IIT Kanpur Professional Blockchain Certification Program, Project Management, Crisis Communication, ETHINDIA 2023 Hacker, NFTNYC2023 Speaker.

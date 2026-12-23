@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+
+# Search & AI Answer Engine Crawlers Explicitly Welcomed
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://harshith.com/sitemap-index.xml
+
+# AI & LLM Context Files
+# Primary summary: https://harshith.com/llms.txt
+# Complete dossier: https://harshith.com/llms-full.txt

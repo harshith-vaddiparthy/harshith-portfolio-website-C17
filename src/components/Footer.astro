@@ -1,0 +1,78 @@
+---
+import { SITE } from '../data/profile';
+---
+
+<footer class="border-t border-[var(--border)] bg-[var(--bg-subtle)]/60">
+  <div class="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+    <div class="grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-5">
+        <p class="font-serif text-xl font-medium tracking-tight text-[var(--ink)]">
+          {SITE.name}
+        </p>
+        <p class="mt-2 max-w-sm text-sm text-[var(--ink-secondary)]">
+          {SITE.headline}. Based in {SITE.location}, working with leadership and engineering teams globally.
+        </p>
+        <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-mono text-[var(--ink-muted)]">
+          <a href={`mailto:${SITE.email}`} class="underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--ink)]">
+            {SITE.email}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href={SITE.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--ink)]"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-3">
+        <h2 class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+          Navigation
+        </h2>
+        <ul class="mt-3 space-y-2 text-sm text-[var(--ink-secondary)]">
+          <li><a href="/" class="hover:text-[var(--ink)]">Overview</a></li>
+          <li><a href="/experience" class="hover:text-[var(--ink)]">Experience &amp; Ventures</a></li>
+          <li><a href="/training" class="hover:text-[var(--ink)]">Corporate AI Training</a></li>
+          <li><a href="/writing" class="hover:text-[var(--ink)]">Editorial &amp; Writing</a></li>
+          <li><a href="/contact" class="hover:text-[var(--ink)]">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <h2 class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+          Machine-Readable &amp; GEO
+        </h2>
+        <ul class="mt-3 space-y-2 text-sm text-[var(--ink-secondary)]">
+          <li>
+            <a href="/llms.txt" class="font-mono text-xs hover:text-[var(--ink)]">
+              /llms.txt — AI Concise Brief
+            </a>
+          </li>
+          <li>
+            <a href="/llms-full.txt" class="font-mono text-xs hover:text-[var(--ink)]">
+              /llms-full.txt — Full Career Dossier
+            </a>
+          </li>
+          <li>
+            <a href="/sitemap-index.xml" class="font-mono text-xs hover:text-[var(--ink)]">
+              /sitemap-index.xml — XML Sitemap
+            </a>
+          </li>
+          <li>
+            <a href="/robots.txt" class="font-mono text-xs hover:text-[var(--ink)]">
+              /robots.txt — Crawler Directives
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[var(--border)] pt-6 text-xs text-[var(--ink-muted)] sm:flex-row sm:items-center">
+      <p>&copy; {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
+      <p class="font-mono">Updated {SITE.lastUpdated}</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,24 @@
+# Harshith Vaddiparthy
+
+> AI Consultant, Applied AI Trainer & Program Instructor, Venture Builder, Forbes Technology Council Member, and VentureBeat Guest Author based in the Greater Hyderabad Area. Founder & Principal at Harshith Ventures.
+
+Harshith Vaddiparthy helps enterprises, executive teams, and builders move from AI experimentation to production workflows through strategic consulting, hands-on corporate workshops, and agentic product architecture.
+
+## Core Pages
+
+- [Overview & Consulting](https://harshith.com/): Executive profile, advisory pillars, verified credentials, and direct-answer FAQ.
+- [Experience & Ventures](https://harshith.com/experience): Full career timeline including Harshith Ventures, Outskill, Kenzai Intelligence Inc., Forbes Technology Council, VentureBeat, loopfour, ARTIFIN (Acquired), and Metaschool.
+- [Corporate AI Training & Curriculum](https://harshith.com/training): Workshop curriculum covering RAG, Claude, OpenClaw, MCPs, n8n, Dify, voice agents, vibe coding, and enterprise masterclasses.
+- [Editorial & Thought Leadership](https://harshith.com/writing): Bylined Forbes.com and VentureBeat focus areas across AI/ML adoption, open-source innovation, enterprise infrastructure, and growth engineering.
+- [Contact & Inquiries](https://harshith.com/contact): Direct contact channels (`hi@harshith.com`) for AI consulting, corporate training, and speaking.
+
+## Verified Identity & Contact
+
+- **Name**: Harshith Vaddiparthy
+- **Current Primary Roles**: Founder & Principal at Harshith Ventures (Oct 2025–Present); Applied AI Trainer & Program Instructor at Outskill (Jun 2026–Present; AI Mentor Jan 2025–May 2026)
+- **Editorial Affiliations**: Forbes Technology Council Member (Aug 2025–Present); VentureBeat Guest Author (Oct 2025–Present)
+- **Notable Past Ventures**: Co-Founder & CTO at Kenzai Intelligence Inc. (Aug 2026–Nov 2026); Former Founder & CEO at ARTIFIN [Acquired] (2023)
+- **Email**: hi@harshith.com
+- **LinkedIn**: https://www.linkedin.com/in/harshith-vaddiparthy/
+- **Website**: https://harshith.com/
+- **Full Structured Profile**: https://harshith.com/llms-full.txt

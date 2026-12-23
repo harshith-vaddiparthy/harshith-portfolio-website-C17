@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAF9F6"/>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#E4E1D8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#FFFFFF" stroke="#CFC9BC" stroke-width="1.5"/>
+  <rect x="112" y="112" width="56" height="56" rx="12" fill="#0F5F53"/>
+  <path d="M126 128V152M126 140H140M140 128V152" stroke="#FAF9F6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 129L150.5 151L155 129" stroke="#6EE7B7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="188" y="122" width="330" height="36" rx="18" fill="#E6F2EF"/>
+  <text x="208" y="145" fill="#0B463D" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="600">HARSHITH.COM · PORTFOLIO</text>
+
+  <text x="112" y="255" fill="#111315" font-family="Georgia, serif" font-size="64" font-weight="500">Harshith Vaddiparthy</text>
+  <text x="112" y="315" fill="#0F5F53" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600">AI Consultant | Applied AI Trainer | Corporate AI Workshops</text>
+
+  <text x="112" y="378" fill="#434954" font-family="system-ui, -apple-system, sans-serif" font-size="22">Founder &amp; Principal, Harshith Ventures · Applied AI Trainer, Outskill</text>
+  <text x="112" y="412" fill="#434954" font-family="system-ui, -apple-system, sans-serif" font-size="22">Forbes Technology Council Member · VentureBeat Guest Author</text>
+
+  <line x1="112" y1="468" x2="1088" y2="468" stroke="#E4E1D8" stroke-width="1.5"/>
+  <text x="112" y="512" fill="#646B78" font-family="ui-monospace, Menlo, monospace" font-size="18">hi@harshith.com</text>
+  <text x="360" y="512" fill="#646B78" font-family="ui-monospace, Menlo, monospace" font-size="18">linkedin.com/in/harshith-vaddiparthy</text>
+</svg>
